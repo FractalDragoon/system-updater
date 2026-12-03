@@ -22,7 +22,7 @@ Running `system-updater.sh` executes the following steps sequentially with fail-
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/SystemUpdater.git
+   git clone https://github.com/<your-username>/system-updater.git
    cd SystemUpdater
    ```
 
